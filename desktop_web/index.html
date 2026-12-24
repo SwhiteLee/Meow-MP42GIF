@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Meow MP42GIF</title>
+  <link rel="stylesheet" href="desktop.css">
+  <script src="cat-rig.js" defer></script>
+  <script src="desktop.js" defer></script>
+</head>
+<body id="meow">
+<svg class="symbol-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-cat" viewBox="0 0 32 32">
+    <g transform="translate(16 16) scale(.455) translate(-113.4 -38.4)">
+      <path fill="#000" d="M90.28 31.58C90.11 25.53 90.82 18.05 92.06 14.49C93.31 10.93 94.73 14.31 95.62 18.76C97.05 25.53 98.12 30.69 101.68 31.05C108.08 31.4 117.16 30.87 124.28 30.33C127.13 30.33 126.95 26.42 127.31 22.32C127.66 18.05 127.66 12.18 129.44 12C131.22 11.82 132.83 20.19 134.43 28.02C136.03 35.32 137.63 42.08 137.45 47.24C137.45 55.25 132.47 60.95 124.46 63.26C117.3 67.3 107.2 66.7 100.07 62.2C94.2 59.35 91.53 54.19 90.64 46.89C89.75 40.84 90.28 35.5 90.28 31.58Z"/>
+      <g><path id="meow-icon-eyes" fill="#fff" d="M94.2 45.64C94.02 41.19 97.94 36.92 102.21 36.74C106.66 36.56 110.93 40.3 111.29 44.75C111.47 49.2 107.91 53.47 103.81 54.01C99.36 54.36 94.2 50.98 94.2 45.64ZM116.27 44.04C116.27 39.59 119.65 35.85 123.57 35.5C128.02 35.14 132.83 38.34 133.36 42.97C134.07 47.42 130.33 52.05 125.71 52.58C121.43 53.47 116.45 49.91 116.27 44.04Z"/><path fill="#000" d="M102.03 36.39C100.43 39.41 99.9 43.51 100.61 46.89C101.14 49.74 102.39 52.41 103.63 54.19C105.06 52.05 106.13 47.78 105.59 44.75C105.24 41.37 104.17 37.99 102.03 36.39Z"/><path fill="#000" d="M124.46 35.14C123.04 37.28 121.79 41.55 121.97 45.46C122.15 49.2 123.21 51.52 124.28 52.94C125.35 51.16 126.6 47.07 126.42 44.04C126.6 40.66 125.71 37.1 124.46 35.14Z"/></g>
+    </g>
+  </symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+  <symbol id="i-first" viewBox="0 0 24 24"><path d="M5 5v14M18 6l-8 6 8 6Z"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-last" viewBox="0 0 24 24"><path d="M19 5v14M6 6l8 6-8 6Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="m15.5 3.5 5 5-2.6.75-2 3.2.4 3.05-1.4 1.4-7.8-7.8 1.4-1.4 3.05.4 3.2-2zM10.9 13.1l-6.4 6.4"/></symbol>
+  <symbol id="i-fur" viewBox="0 0 64 64"></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 18V6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v2M3 18l2.3-7h16.4L20 18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 24 24"><path d="M9 4H5a1 1 0 0 0-1 1v4m11-5h4a1 1 0 0 1 1 1v4M4 15v4a1 1 0 0 0 1 1h4m11-5v4a1 1 0 0 1-1 1h-4m-3-12v8m-4-4h8"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 4H6a2 2 0 0 0-2 2v10"/></symbol>
+  <symbol id="i-paste" viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="4" rx="1.5"/><path d="M8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2m-8 8h8m-8 4h5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.3-5.5 9.5-5.5 9.5 5.5 9.5 5.5-3.3 5.5-9.5 5.5S2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.2"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3"/></symbol>
+  <symbol id="i-remove" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<header class="app-chrome" aria-label="应用标题栏">
+  <div class="app-chrome-inner"><span class="app-stamp" aria-hidden="true"><svg><use href="#i-cat"/></svg></span><span class="app-name">Meow <span>MP42GIF</span></span></div>
+</header>
+<main class="workspace">
+  <div class="workspace-top">
+    <section class="cat-deck" aria-label="转换队列">
+      <div class="cat-lane" id="catLane" data-phase="idle">
+        <div class="lane-bank lane-input"><span class="lane-label">待处理 <b data-left>0</b></span><div class="discs" data-input aria-hidden="true"></div></div>
+        <div class="cat-stage">
+          <svg class="cat" viewBox="48 0 124 108" aria-hidden="true">
+            <defs>
+              <clipPath id="cat-ledge-clip"><rect x="43" y="-5" width="134" height="119"/></clipPath>
+              <filter id="cat-keyline" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+                <feMorphology in="SourceAlpha" operator="dilate" radius=".85" result="rim"/>
+                <feFlood flood-color="#4b4b4b" result="ink"/>
+                <feComposite in="ink" in2="rim" operator="in" result="edge"/>
+                <feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+              <clipPath id="cat-eye-clip"><path d="M94.2 45.64C94.02 41.19 97.94 36.92 102.21 36.74C106.66 36.56 110.93 40.3 111.29 44.75C111.47 49.2 107.91 53.47 103.81 54.01C99.36 54.36 94.2 50.98 94.2 45.64ZM116.27 44.04C116.27 39.59 119.65 35.85 123.57 35.5C128.02 35.14 132.83 38.34 133.36 42.97C134.07 47.42 130.33 52.05 125.71 52.58C121.43 53.47 116.45 49.91 116.27 44.04Z"/></clipPath>
+            </defs>
+            <g class="cat-ink" fill="#000" filter="url(#cat-keyline)">
+              <path class="cat-tail" d="M77.47 157.25C69.81 149.59 61.98 139.27 59.49 128.06C56.64 115.6 59.31 99.22 63.94 88.36C68.57 77.15 75.87 64.69 80.32 61.66C81.92 60.42 82.81 61.66 82.63 64.15C82.27 70.38 75.69 82.49 71.77 91.57C67.32 101.53 64.65 110.79 65.36 122.36C65.72 136.07 69.99 148.35 77.47 157.25Z"/>
+              <path class="cat-body" clip-path="url(#cat-ledge-clip)" d="M90.28 36.58C90.11 30.53 90.82 23.05 92.06 19.49C93.31 15.93 94.73 19.31 95.62 23.76C97.05 30.53 98.12 35.69 101.68 36.05C108.08 36.4 117.16 35.87 124.28 35.33C127.13 35.33 126.95 31.42 127.31 27.32C127.66 23.05 127.66 17.18 129.44 17C131.22 16.82 132.83 25.19 134.43 33.02C136.03 40.32 137.63 47.08 137.45 52.24C137.45 60.25 132.47 65.95 123.4 68.2C121.9 68.65 121.5 69.25 122.3 70.2C124.7 73.05 131.6 84.5 134.8 93.1C136.4 97.4 139.15 102.4 140.8 105.7C141.9 107.9 143 111.2 140.1 111.75C137.2 112.3 134.7 111.75 133.6 110.4C132.5 109.05 132.6 108 130.2 108C119.75 108 107.25 108 96.8 108C94.4 108 94.5 109.05 93.4 110.4C92.3 111.75 89.8 112.3 86.9 111.75C84 111.2 85.1 107.9 86.2 105.7C87.85 102.4 90.6 97.4 92.2 93.1C95.4 84.5 102.3 73.05 104.7 70.2C105.5 69.25 105.1 68.65 103.6 68.2C94.2 64.35 91.53 59.19 90.64 51.89C89.75 45.84 90.28 40.5 90.28 36.58Z"/>
+              <g class="cat-hands" opacity="1">
+                <path class="cat-arm-left" opacity="0"/><path class="cat-arm-right" opacity="0"/>
+              </g>
+            </g>
+            <g class="cat-face" clip-path="url(#cat-eye-clip)" transform="translate(0 5)">
+              <rect x="91" y="34" width="46" height="27" fill="#fff"/>
+              <g class="cat-pupils" fill="#000"><path d="M102.03 36.39C100.43 39.41 99.9 43.51 100.61 46.89C101.14 49.74 102.39 52.41 103.63 54.19C105.06 52.05 106.13 47.78 105.59 44.75C105.24 41.37 104.17 37.99 102.03 36.39Z"/><path d="M124.46 35.14C123.04 37.28 121.79 41.55 121.97 45.46C122.15 49.2 123.21 51.52 124.28 52.94C125.35 51.16 126.6 47.07 126.42 44.04C126.6 40.66 125.71 37.1 124.46 35.14Z"/></g>
+            </g>
+            <g class="cat-mouth" transform="translate(0 5)">
+              <g class="cat-mouth-opening" opacity="0">
+                <path class="cat-mouth-triangle" fill="#c82743" d="M113.5 54.6Q114 54.6 114.4 55.33L117.3 60.17Q117.94 61.33 116.55 61.33H110.45Q109.06 61.33 109.7 60.17L112.6 55.33Q113 54.6 113.5 54.6Z"/>
+                <path fill="#f46270" d="M110.53 60.39Q111.02 59.41 112.17 59.41Q113.02 59.41 113.5 59.9Q113.98 59.41 114.83 59.41Q115.98 59.41 116.47 60.39Z"/>
+              </g>
+            </g>
+            <g class="cat-paw-marks" fill="none" stroke="#bdbdbd" stroke-width="1.15" stroke-linecap="round">
+              <path class="cat-paw-left" opacity="0"/><path class="cat-paw-right" opacity="0"/>
+              <path class="cat-grip-left" opacity="0"/><path class="cat-grip-right" opacity="0"/>
+            </g>
+          </svg>
+          <button type="button" class="cat-tap" id="catSpeak" aria-label="和猫咪打招呼" title="点我喵一声"></button>
+          <div class="cat-bubble" id="catBubble" role="status" aria-atomic="true"></div>
+        </div>
+        <div class="lane-bank lane-output"><span class="lane-label">成品 <b data-right>0</b></span><div class="discs" data-output aria-hidden="true"></div></div>
+        <p class="scene-tagline">Meow会把视频变成GIF</p>
+        <div id="traveller" class="flight-layer" aria-hidden="true"><span class="orb orb-metric"></span></div>
+      </div>
+      <button type="button" id="startBatch" class="start-batch" aria-label="开始转换" title="开始转换" disabled><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+    </section>
+  </div>
+  <div class="output-settings">
+    <svg aria-hidden="true"><use href="#i-folder"/></svg><span class="output-label">输出目录</span>
+    <output id="outputPath">跟随原视频目录</output>
+    <button type="button" id="pickOutput">选择目录</button>
+    <button type="button" id="resetOutput" hidden>恢复默认</button>
+    <button type="button" id="openOutput" hidden>打开成品目录</button>
+  </div>
+  <section class="settings" id="settings" aria-label="转换参数">
+    <div class="settings-grid">
+        <div class="setting size-setting">
+          <label for="percent">目标尺寸 <output id="sizeValue" for="percent">50%</output></label>
+          <div class="size-controls"><input type="range" id="percent" min="1" max="100" value="50"><label class="original-control" title="使用原尺寸"><input type="checkbox" id="originalSize" aria-label="使用原尺寸"><span>1:1</span></label></div>
+        </div>
+        <div class="setting"><label for="fps">帧率 <output id="fpsValue" for="fps">12 fps</output></label><input type="range" id="fps" min="2" max="30" value="12" aria-describedby="fpsHint"><span class="sr-only" id="fpsHint">每项不超过原片帧率</span></div>
+        <div class="setting"><label for="colors">颜色数 <output id="colorsValue" for="colors">256 色</output></label><input type="range" id="colors" min="0" max="3" value="3" aria-valuetext="256 色"></div>
+        <div class="setting"><label for="dither">抖动</label><select id="dither"><option value="bayer:bayer_scale=3">拜耳 · 清晰</option><option value="sierra2_4a">Sierra · 柔和</option><option value="none">无</option></select></div>
+        <div class="setting loop-setting"><label for="loop">循环播放</label><label class="switch" title="循环播放"><input type="checkbox" id="loop" role="switch" aria-label="循环播放" checked><span aria-hidden="true"></span></label></div>
+    </div>
+  </section>
+  <p id="environment" class="callout" role="status" hidden></p>
+  <section class="queue" id="dropArea" aria-label="视频任务，可拖入本地文件">
+    <div class="queue-meta"><span id="summary">正在连接桌面引擎…</span><small id="sizeSummary"></small><button type="button" id="clearDone" hidden>清空已完成</button></div>
+    <ul class="task-list" id="taskList" tabindex="0" aria-label="转换任务列表"></ul>
+    <button type="button" class="add-video" id="addVideo" disabled><svg aria-hidden="true"><use href="#i-plus"/></svg><b>添加视频</b><small>或拖到列表</small></button>
+  </section>
+</main>
+<template id="rowTemplate">
+  <li class="task">
+    <div class="task-line">
+      <button type="button" class="thumb" data-op="preview" aria-label="预览视频或 GIF" title="预览视频或 GIF" aria-haspopup="dialog" aria-controls="mediaPreview"><svg aria-hidden="true"><use href="#i-film"/></svg><img alt="" hidden></button>
+      <span class="task-info"><b></b><small></small></span>
+      <div class="task-status"><span data-state></span></div>
+      <div class="task-sizes"><span class="actual" hidden></span><span class="estimate" hidden></span></div>
+      <div class="task-commands" role="group" aria-label="任务操作">
+        <button type="button" data-op="start" aria-label="转换这条" title="转换这条"><svg><use href="#i-play"/></svg></button>
+        <button type="button" data-op="cancel" aria-label="取消这条" title="取消这条" hidden><svg><use href="#i-stop"/></svg></button>
+        <button type="button" data-op="edit" aria-haspopup="dialog" aria-controls="inspector" aria-label="手动抽帧" title="手动抽帧"><svg><use href="#i-mark"/></svg></button>
+        <button type="button" data-op="copy" aria-label="复制抽帧记录" title="复制抽帧记录"><svg><use href="#i-copy"/></svg></button>
+        <button type="button" data-op="paste" aria-label="粘贴抽帧记录" title="粘贴抽帧记录"><svg><use href="#i-paste"/></svg></button>
+        <button type="button" data-op="remove" aria-label="移除任务" title="移除任务"><svg><use href="#i-remove"/></svg></button>
+      </div>
+    </div>
+  </li>
+</template>
+<div class="task-menu" id="taskMenu" role="menu" aria-label="任务操作" hidden>
+  <button type="button" role="menuitem" data-op="preview"><svg aria-hidden="true"><use href="#i-eye"/></svg>预览 MP4 / GIF</button>
+  <button type="button" role="menuitem" data-op="start"><svg aria-hidden="true"><use href="#i-play"/></svg>转换这条</button>
+  <button type="button" role="menuitem" data-op="cancel"><svg aria-hidden="true"><use href="#i-stop"/></svg>取消这条</button>
+  <button type="button" role="menuitem" data-op="edit"><svg aria-hidden="true"><use href="#i-mark"/></svg>手动抽帧</button>
+  <button type="button" role="menuitem" data-op="copy"><svg aria-hidden="true"><use href="#i-copy"/></svg>复制抽帧记录</button>
+  <button type="button" role="menuitem" data-op="paste"><svg aria-hidden="true"><use href="#i-paste"/></svg>粘贴抽帧记录</button>
+  <button type="button" role="menuitem" data-op="clear-marks"><svg aria-hidden="true"><use href="#i-remove"/></svg>清空抽帧记录</button>
+  <hr role="separator">
+  <button type="button" role="menuitem" data-op="save-as"><svg aria-hidden="true"><use href="#i-save"/></svg>另存 GIF</button>
+  <button type="button" role="menuitem" data-op="folder"><svg aria-hidden="true"><use href="#i-folder"/></svg>打开所在文件夹</button>
+  <hr role="separator">
+  <button type="button" role="menuitem" data-op="remove"><svg aria-hidden="true"><use href="#i-remove"/></svg>移除任务</button>
+</div>
+<dialog id="mediaPreview" class="inspector media-preview" aria-labelledby="mediaPreviewTitle">
+  <div class="editor-content">
+    <header class="editor-title">
+      <div><h1 id="mediaPreviewTitle">预览</h1><p id="mediaPreviewName"></p></div>
+      <button type="button" id="closeMediaPreview" class="icon-plain" title="关闭" aria-label="关闭预览" autofocus><svg aria-hidden="true"><use href="#i-remove"/></svg></button>
+    </header>
+    <div class="segment" role="group" aria-label="预览格式">
+      <button type="button" id="previewMp4" aria-pressed="true">MP4</button>
+      <button type="button" id="previewGif" aria-pressed="false">GIF</button>
+    </div>
+    <div class="viewer preview-viewer">
+      <video id="mediaPreviewVideo" controls preload="metadata" playsinline disablepictureinpicture controlslist="nodownload noremoteplayback" hidden></video>
+      <img id="mediaPreviewImage" alt="已输出的 GIF" hidden>
+      <p id="mediaPreviewMessage" role="status" hidden></p>
+    </div>
+  </div>
+</dialog>
+<dialog id="inspector" class="inspector" aria-labelledby="editorTitle">
+  <div class="editor-content">
+    <header class="editor-title marks-title">
+      <h1 id="editorTitle">手动抽帧</h1>
+      <button type="button" id="closeInspector" class="icon-plain" title="关闭" aria-label="关闭" autofocus><svg aria-hidden="true"><use href="#i-remove"/></svg></button>
+      <div class="editor-subtitle"><small id="editHint">留空跟随帧率 · 首次标记默认 0.5 秒 · 关闭保存</small><p id="editorFile"></p></div>
+    </header>
+    <div class="inspector-head">
+      <div class="segment" aria-label="画面"><button type="button" id="showSource" aria-pressed="true">原片</button><button type="button" id="showGif" aria-pressed="false">GIF 预览</button></div>
+    </div>
+    <div class="viewer editor-viewer">
+      <video id="sourceVideo" preload="auto" playsinline disablepictureinpicture disableRemotePlayback aria-label="原片，点击播放或暂停"></video>
+      <div id="gifViewer" hidden><img id="gifImage" alt="GIF 预览" hidden><span id="previewStatus" role="status"></span></div>
+      <p id="playerError" class="callout" hidden>无法播放此视频编码。仍可整段转换；手动抽帧前可先把素材转成 H.264 MP4。</p>
+    </div>
+    <div class="editor-timeline" id="seekControls" role="group" aria-label="播放和逐帧定位">
+      <div class="shortcut-guide" id="shortcutGuide" role="group" aria-label="点击按键可修改抽帧快捷键">
+        <button type="button" data-shortcut="first"><span>首帧</span><kbd>Q</kbd></button>
+        <button type="button" data-shortcut="prev"><span>上一帧</span><kbd>A</kbd></button>
+        <button type="button" data-shortcut="play"><span>播放/暂停</span><kbd>空格</kbd></button>
+        <button type="button" data-shortcut="next"><span>下一帧</span><kbd>D</kbd></button>
+        <button type="button" data-shortcut="last"><span>尾帧</span><kbd>E</kbd></button>
+        <button type="button" data-shortcut="mark"><span>标记帧</span><kbd>W</kbd></button>
+        <span id="shortcutStatus" class="sr-only" role="status"></span>
+      </div>
+      <div class="seek-controls">
+      <div class="transport">
+        <button type="button" data-frame="first" aria-label="首帧" title="首帧" disabled><svg aria-hidden="true"><use href="#i-first"/></svg></button>
+        <button type="button" data-frame="prev" aria-label="上一帧" title="上一帧" disabled><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <button type="button" id="framePlay" class="frame-play" aria-label="播放" title="播放" disabled><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+        <button type="button" data-frame="next" aria-label="下一帧" title="下一帧" disabled><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+        <button type="button" data-frame="last" aria-label="尾帧" title="尾帧" disabled><svg aria-hidden="true"><use href="#i-last"/></svg></button>
+        <button type="button" id="markFrame" aria-label="标记当前帧" title="标记当前帧" disabled><svg aria-hidden="true"><use href="#i-pin"/></svg></button>
+      </div>
+      <input type="range" id="seek" min="0" max="0" step="any" value="0" aria-label="视频定位" disabled>
+      <label><input type="number" id="frameTime" min="0" step=".001" value="0.000" aria-label="定位秒数" disabled><span id="frameDuration">秒</span></label>
+      </div>
+    </div>
+    <section class="mark-strip" aria-label="已标记画面">
+      <div class="mark-strip-head">
+        <b id="markCount">已标记帧</b>
+        <div class="mark-strip-actions">
+          <label class="gap"><span>帧间隔</span><input type="number" id="gap" min=".02" max="60" step=".01" placeholder="自动" aria-label="帧间隔，秒" aria-describedby="editHint"><span>秒/帧</span></label>
+          <button type="button" id="clearMarks" disabled>清空</button>
+        </div>
+      </div>
+      <div id="markList"></div>
+    </section>
+    <div id="editorNotice" class="editor-notice" role="status" hidden></div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

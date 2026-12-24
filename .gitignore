@@ -1,0 +1,7 @@
+node_modules/
+build/
+release/*
+!release/Meow-MP42GIF-Setup-v2.3.7.exe
+*.pyc
+__pycache__/
+.env

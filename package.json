@@ -1,0 +1,43 @@
+{
+  "name": "mp42gif-electron",
+  "version": "2.3.7",
+  "private": true,
+  "description": "Meow MP42GIF · 本地批量视频转 GIF",
+  "author": "MP42GIF",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --check main.cjs && node --check preload.cjs && node --check desktop_web/desktop.js && node tools/test_motion.cjs && python tools/test_worker.py",
+    "dist": "powershell -NoProfile -File build-electron.ps1"
+  },
+  "devDependencies": {
+    "electron": "45.4.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.bolegames.mp42gif.electron",
+    "productName": "Meow MP42GIF",
+    "artifactName": "Meow-MP42GIF-v${version}.${ext}",
+    "directories": { "output": "release/meow-2.3.7" },
+    "files": ["main.cjs", "preload.cjs", "package.json"],
+    "extraResources": [
+      { "from": "build/worker/mp42gif-engine", "to": "engine" },
+      { "from": "desktop_web", "to": "desktop_web", "filter": ["index.html", "desktop.css", "desktop.js", "cat-rig.js", "cat-voice-*.wav"] },
+      { "from": "icon.ico", "to": "icon.ico" },
+      { "from": "使用说明.txt", "to": "使用说明.txt" }
+    ],
+    "win": {
+      "target": ["nsis", "zip"],
+      "icon": "icon.ico",
+      "signExecutable": false
+    },
+    "nsis": {
+      "artifactName": "Meow-MP42GIF-Setup-v${version}.${ext}",
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Meow MP42GIF",
+      "createDesktopShortcut": true
+    }
+  }
+}
